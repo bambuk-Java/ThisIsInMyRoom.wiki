@@ -14,6 +14,7 @@ Hauptbereiche der Webseite:
 
     Galerie:
         Bildergalerie: Sammlung von hochauflösenden Bildern von verschiedenen Sachen
+        Video: ein Video, das inspirieren sollte, mit schönen generierten Bildern.
 
     Kontaktseite:
         Kontaktformular: Name, E-Mail, Nachricht
@@ -22,7 +23,7 @@ Hauptbereiche der Webseite:
 Funktionen:
 
     Responsive Design: Die Webseite soll auf verschiedenen Geräten gut aussehen (Smartphones, Tablets, Desktops).
-    Interaktive Elemente: Animationen beim laden der SEite.
+    Interaktive Elemente: Animationen beim laden der Seite.
     Bildergalerie: Slider mit Bildern.
 
 
