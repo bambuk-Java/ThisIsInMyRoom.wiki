@@ -1,6 +1,12 @@
-## 30.09.2024
+## 6.09.2024
 Ich habe mich entschieden einen Klon dieser Webseite zu machen: https://dribbble.com/shots/20461053-AI-WORK-AI-Art-Gallery-Animation
 dazu werde ich Next.js und Tailwind verwenden.
-## 06.09.2024
-Auf den 6. September habe ich etwa die Hälfte der Webseite statisch programmiert. Am meisten Probleme hatte ich mit den Vektor grafiken, die ich zum teil neu machen musste. 
+## 13.09.2024
+Auf den 13. September habe ich etwa die Hälfte der Webseite statisch programmiert. Am meisten Probleme hatte ich mit den Vektor grafiken, die ich zum teil neu machen musste. 
 Ich nehme mir vor bis nächste Woche mindestens 2/3 der statischen Webseite fertig zu haben!
+## 27.09.2024
+Ich habe es geschafft! etwa 2/3 der statischen Webseite habe ich jetzt fertig. Weiterhin haben mir die Vektorgrafiken grosse probleme bereitet, da ich mich nicht so damit auskenne ist es Für mich etwas komplizierter.
+Auf das nächste Mal nehme ich mir vor ein statisches Mock-up fertig zu haben, weil wir uns erst wieder in einem Monat treffen.
+
+## 25.10.2024
+Ein statisches Mock-up der Webseite ist fertig. Es ist noch nicht wirklich responsive, aber das wird auch noch nicht angesehen. Um die Webseite etwas schöner zu machen, habe ich mir vorgenommen animationen mit framer-motion zu machen. Ich habe auch ebenfalls schon effekte raus gesucht, die ich verwenden will:
