@@ -28,9 +28,6 @@ Funktionen:
    Interaktive Elemente: Animationen beim laden der Seite.
    Bildergalerie: Slider mit Bildern.
 
-
-WireFrame:
-
 Inspo:
 https://dribbble.com/shots/20461053-AI-WORK-AI-Art-Gallery-Animation
 
