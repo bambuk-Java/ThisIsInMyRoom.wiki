@@ -1,5 +1,5 @@
 # Einführung
-Ich Plane schöne Landschaften, die ich über die letzten Jahren gesehen habe in eine hübsche Gallerie zu packen und ein Kreatives Video, zu meinem Prozess
+Ich Plane schöne Landschaften, die ich über die letzten Jahren gesehen habe in eine hübsche Gallerie zu packen und ein Kreatives Video, zu meinem Prozess dazu zu machen.
 
 ## Auswahl der Orte
 Zur verfügung stehen mir Orte, die ich in den Ferien besucht habe oder bei mir in der Nähe sind. Es werden Hauptsächlich Landschaften, skylines, Städte und Strand Bilder sein. 
