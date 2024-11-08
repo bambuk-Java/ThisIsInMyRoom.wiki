@@ -10,3 +10,6 @@ Auf das nächste Mal nehme ich mir vor ein statisches Mock-up fertig zu haben, w
 
 ## 25.10.2024
 Ein statisches Mock-up der Webseite ist fertig. Es ist noch nicht wirklich [responsive](https://de.wikipedia.org/wiki/Responsive_Webdesign), aber das wird auch noch nicht angesehen. Um die Webseite etwas schöner zu machen, habe ich mir vorgenommen animationen mit [Framer Motion ](https://www.framer.com/motion/)zu machen. Ich habe auch ebenfalls schon effekte raus gesucht, die ich verwenden will.
+
+## 08.11.2024
+Ich habe eine [Framer-motion-example-Webseite ](https://framermotionexamples.com/)gefunden, welche gute usecases für framer-motion klassen hat. Ich habe jetzt eine Liste gemacht mit beispielen, die ich versuche in meine Webseite einzubauen.
