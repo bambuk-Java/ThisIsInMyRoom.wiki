@@ -1,7 +1,7 @@
 Ich habe mich auf einer [Framer motions Components seite](https://framermotionexamples.com) inspirieren lassen und werde ein Paar von den Ideen versuchen in meine Webseite einzubauen. Hier ist die Liste dieser, die ich einbauen möchte, oder einfach cool finde.
 
 ## Allgemein
-[scroll progression](https://framermotionexamples.com/example/framer-motion-usescroll?s=free)
+[scroll progression](https://framermotionexamples.com/example/framer-motion-usescroll?s=free) \n
 [sequencing von Elementen](https://framermotionexamples.com/example/framer-motion-sequencing?s=free)
 [dration based spring](https://framermotionexamples.com/example/framer-motion-duration-based-springs?s=free)
 [Accortion animation](https://framermotionexamples.com/example/framer-motion-accordion?s=free)
