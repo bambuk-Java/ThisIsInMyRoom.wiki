@@ -9,7 +9,7 @@ Ich habe mich auf einer [Framer motions Components seite](https://framermotionex
 [transition](https://framermotionexamples.com/example/framer-motion-transition-prop?s=free)
 ## Bilder
 [Hover Animation für die Bilder](https://framermotionexamples.com/example/the-initial-property?s=free)\
-[Image gallery animation](https://framermotionexamples.com/example/framer-motion-image-gallery?s=free)\
+[Image gallery animation](https://framermotionexamples.com/example/framer-motion-image-gallery?s=free)(implementiert)\
 [dynamische Navbar](https://framermotionexamples.com/example/framer-motion-dynamic-navigation-example?s=free) (implementiert)
 ## buttons
 [für die FAQ section](https://framermotionexamples.com/example/menu-svg-animation?s=free)
