@@ -7,7 +7,7 @@ Zur verfügung stehen mir Orte, die ich in den Ferien besucht habe oder bei mir 
 //ich werde noch Orte Hinzügen, muss aber noch mein Speicher suchen!!
 
 # Kamera
-[https://www.nikon.ch/de_CH/product/cameras/d780](https://www.nikon.ch/de_CH/product/cameras/d780)
+[Nikon D200](https://www.digitalkamera.de/Kamera/Nikon/D200.aspx)
 
 ## Bearbeitungstool
 [Adobe photoshop](https://www.adobe.com/ch_de/products/photoshop.html)
