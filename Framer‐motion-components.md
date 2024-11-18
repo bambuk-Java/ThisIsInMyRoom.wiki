@@ -8,7 +8,7 @@ Ich habe mich auf einer [Framer motions Components seite](https://framermotionex
 [IN view animation](https://framermotionexamples.com/example/framer-motion-accordion?s=free)
 [transition](https://framermotionexamples.com/example/framer-motion-transition-prop?s=free)
 ## Bilder
-[Hover Animation für die Bilder](https://framermotionexamples.com/example/the-initial-property?s=free)\
+[Hover Animation für die Bilder](https://framermotionexamples.com/example/the-initial-property?s=free)(wird nicht implementiert)\
 [Image gallery animation](https://framermotionexamples.com/example/framer-motion-image-gallery?s=free)(implementiert)\
 [dynamische Navbar](https://framermotionexamples.com/example/framer-motion-dynamic-navigation-example?s=free) (implementiert)
 ## buttons
