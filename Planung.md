@@ -28,7 +28,7 @@ Funktionen:
    Interaktive Elemente: Animationen beim laden der Seite.
    Bildergalerie: Slider mit Bildern.
 
-Inspo:
-https://dribbble.com/shots/20461053-AI-WORK-AI-Art-Gallery-Animation
+[Inspo](https://dribbble.com/shots/20461053-AI-WORK-AI-Art-Gallery-Animation)
+
 
 Das Ziel ist eine Startseite sowie diese Zu machen, die auf mein Thema angepasst ist. 
