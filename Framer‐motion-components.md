@@ -5,7 +5,7 @@ Ich habe mich auf einer [Framer motions Components seite](https://framermotionex
 [sequencing von Elementen](https://framermotionexamples.com/example/framer-motion-sequencing?s=free)\
 [dration based spring](https://framermotionexamples.com/example/framer-motion-duration-based-springs?s=free)\
 [Accortion animation](https://framermotionexamples.com/example/framer-motion-accordion?s=free)\
-[IN view animation](https://framermotionexamples.com/example/framer-motion-accordion?s=free)
+[IN view animation](https://framermotionexamples.com/example/framer-motion-useinview?s=free)
 [transition](https://framermotionexamples.com/example/framer-motion-transition-prop?s=free)
 ## Bilder
 [Hover Animation für die Bilder](https://framermotionexamples.com/example/the-initial-property?s=free)(wird nicht implementiert)\
