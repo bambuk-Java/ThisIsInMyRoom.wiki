@@ -10,6 +10,7 @@ Zur verfügung stehen mir Orte, die ich in den Ferien besucht habe oder bei mir 
 
 # Kamera
 [Nikon D200](https://www.digitalkamera.de/Kamera/Nikon/D200.aspx)
+[Panasonic D-Snap SV-AV100](https://www.avguide.ch/testbericht/allzeit-bereit-panasonic-sd-camcorder-sv-av100)
 
 ## Bearbeitungstool
 [Adobe photoshop](https://www.adobe.com/ch_de/products/photoshop.html)
