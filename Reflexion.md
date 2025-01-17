@@ -16,3 +16,26 @@ Ich habe eine [Framer-motion-example-Webseite ](https://framermotionexamples.com
 
 ## 15.11.2024
 Ich habe jetzt die [image Gallerie ](https://framermotionexamples.com/example/framer-motion-image-gallery?s=free)implementiert. Aber habe entdeckt, dass die proportionen nicht ganz stimmen. Nämlich sind die Seiten etwas zu gross, das es nicht ganz auf den Screen passt. So kann man nicht alles gleichzeitig sehen kann.
+
+## 22.11.2024
+Ich suche mir jetzt ein Paar Bilder aus meinen gespeicherten Fotos heraus, welche zum thema der Webseite passen würden. Ich bin mir noch unsicher wieviele Bilder Ich verwenden sollte. Ich habe einfach mal grob durchsortiert.
+
+## 29.11.2024
+Die Sortierten Bilder gefallen mir jetzt auf den zweiten Blick doch nicht so gut. Ich schaue nochmals kurz durch. und werde mal die Auflösung dieser Bilder prüfen.
+
+## 6.12.2024
+Von letzter Woche weiss ich jetzt das diese Bilder alle zu hohe Auflösung haben. diese muss ich noch runter Skalieren und vielleich merhere Versionen für verschiedene Uscases der Bilder haben.
+
+##13.12.2024
+Heute nehme ich es ein Wenig lockerer und mache den finalen Cut für die ganzen Bilder. Hat lange gedauert, habe jetzt aber die besten Bilder.
+
+## 20.12.2024
+Mit der Bildergallerie bin ich noch unzufrieden. Ich werde diese doch anders umsetzen als geplant. Ich werde so einen [Gallerietyp](https://framermotionexamples.com/example/framer-motion-apple-watch-app-menu)einsetzen.
+
+## 10.1.2025
+Heute habe ich die Komplette funktionalität der Gallerie implemenitert. Sie Läuft einwandfrei!
+
+## 17.1.2025
+Mir Fehlen noch spezifische Bilder von meinen Kameras und Handy, die ich noch einbringen will! Ich überlege noch, ob ich noch ein Backend implementieren will.
+
+
