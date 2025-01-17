@@ -19,3 +19,4 @@ Ich habe mich auf einer [Framer motions Components seite](https://framermotionex
 [SVG morph](https://framermotionexamples.com/example/framer-motion-morphsvg-example?s=free)\
 [coole button animation](https://framermotionexamples.com/example/framer-motion-3d-shapes-button?s=free)\
 [coole kamera](https://framermotionexamples.com/example/framer-motion-3d-layoutorthographiccamera?s=free)
+[cooles UI](https://framermotionexamples.com/example/framer-motion-apple-watch-app-menu) (implementiert)
