@@ -1,9 +1,11 @@
 ## 6.09.2024
 Ich habe mich entschieden einen Klon dieser Webseite zu machen: https://dribbble.com/shots/20461053-AI-WORK-AI-Art-Gallery-Animation
 dazu werde ich Next.js und Tailwind verwenden.
+
 ## 13.09.2024
 Auf den 13. September habe ich etwa die Hälfte der Webseite statisch programmiert. Am meisten Probleme hatte ich mit den [Vektor_Grafiken](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics), die ich zum teil neu machen musste. 
 Ich nehme mir vor bis nächste Woche mindestens 2/3 der statischen Webseite fertig zu haben!
+
 ## 27.09.2024
 Ich habe es geschafft! etwa 2/3 der statischen Webseite habe ich jetzt fertig. Weiterhin haben mir die [Vektor_Grafiken](https://de.wikipedia.org/wiki/Scalable_Vector_Graphics) grosse probleme bereitet, da ich mich nicht so damit auskenne ist es Für mich etwas komplizierter.
 Auf das nächste Mal nehme ich mir vor ein statisches Mock-up fertig zu haben, weil wir uns erst wieder in einem Monat treffen.
@@ -26,7 +28,7 @@ Die Sortierten Bilder gefallen mir jetzt auf den zweiten Blick doch nicht so gut
 ## 6.12.2024
 Von letzter Woche weiss ich jetzt das diese Bilder alle zu hohe Auflösung haben. diese muss ich noch runter Skalieren und vielleich merhere Versionen für verschiedene Uscases der Bilder haben.
 
-##13.12.2024
+## 13.12.2024
 Heute nehme ich es ein Wenig lockerer und mache den finalen Cut für die ganzen Bilder. Hat lange gedauert, habe jetzt aber die besten Bilder.
 
 ## 20.12.2024
